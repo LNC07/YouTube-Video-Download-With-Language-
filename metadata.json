@@ -1,0 +1,6 @@
+{
+  "name": "DubTrack",
+  "description": "Inspect and download YouTube audio tracks and muxed videos in every supported original or dubbed language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
